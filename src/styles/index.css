@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-coral: #f55e57;
+  --color-coral-600: #e04e48;
+  --color-coral-light: #fff5f4;
+  --color-cream: #fcfbf2;
+  --color-navy: #1b2637;
+  --color-navy-600: #141c29;
+  --color-ink: #031314;
+  --color-gray-600: #374151;
+  --color-gray-400: #6b7280;
+  --color-gray-200: #e8e6df;
+  --color-gray-100: #f3f4f6;
+
+  --font-family-sans: "Poppins", sans-serif;
+
+  --shadow-soft: 0 4px 24px rgba(3, 19, 20, 0.06);
+  --shadow-soft-hover: 0 8px 30px rgba(3, 19, 20, 0.08);
+
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 20px;
+  --radius-full: 9999px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #374151;
+  background: #fcfbf2;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+input,
+select,
+textarea,
+button {
+  font-size: 16px;
+}
+
+@media (min-width: 640px) {
+  input,
+  select,
+  textarea,
+  button {
+    font-size: inherit;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+::-webkit-scrollbar-thumb {
+  background: #e8e6df;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
