@@ -1,4 +1,5 @@
 import axios from 'axios'
+import { RESTAURANT_DASHBOARD_URL } from '../lib/constants'
 
 const PROD_API_URL = 'https://api.registro.tabiapp.tech'
 
@@ -109,7 +110,7 @@ apiClient.interceptors.response.use(
       } catch (err) {
         processQueue(err, null)
         localStorage.removeItem('auth-storage')
-        window.location.href = '/login'
+        window.location.href = RESTAURANT_DASHBOARD_URL
         return Promise.reject(err)
       } finally {
         isRefreshing = false

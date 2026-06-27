@@ -1,5 +1,8 @@
 export const LANDING_URL = import.meta.env.VITE_LANDING_URL ?? 'https://tabiapp.tech'
 
+export const RESTAURANT_DASHBOARD_URL =
+  import.meta.env.VITE_RESTAURANT_DASHBOARD_URL ?? 'https://restaurante.tabiapp.tech/dashboard'
+
 export const RESTAURANT_TYPES = [
   { value: 'casual', label: 'Casual' },
   { value: 'fine_dining', label: 'Fine Dining' },

@@ -1,10 +1,10 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Clock, BarChart2, Calendar, Star } from 'lucide-react'
 import { Button } from '../../../components/ui/Button'
 import { useOnboarding } from '../../../hooks/useOnboarding'
 import { Logo } from '../../../components/brand/Logo'
+import { RESTAURANT_DASHBOARD_URL } from '../../../lib/constants'
 
 export function Step0Welcome() {
   const { start, resume, restaurantId } = useOnboarding()
@@ -115,9 +115,12 @@ export function Step0Welcome() {
           </p>
           <p className="text-white/50 text-sm mt-6">
             ¿Ya tienes cuenta?{' '}
-            <Link to="/login" className="text-[#f55e57] font-semibold hover:underline">
+            <a
+              href={RESTAURANT_DASHBOARD_URL}
+              className="text-[#f55e57] font-semibold hover:underline"
+            >
               Inicia sesión
-            </Link>
+            </a>
           </p>
         </motion.div>
       </motion.div>

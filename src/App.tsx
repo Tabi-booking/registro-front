@@ -1,5 +1,5 @@
 import { Navigate, Route, Routes } from 'react-router-dom'
-import { LoginPage } from './pages/auth/LoginPage'
+import { RestaurantDashboardRedirect } from './pages/auth/RestaurantDashboardRedirect'
 import { OnboardingPage } from './pages/onboarding/OnboardingPage'
 
 export default function App() {
@@ -7,7 +7,7 @@ export default function App() {
     <Routes>
       <Route path="/" element={<Navigate to="/registro" replace />} />
       <Route path="/registro" element={<OnboardingPage />} />
-      <Route path="/login" element={<LoginPage />} />
+      <Route path="/login" element={<RestaurantDashboardRedirect />} />
       <Route path="/onboarding" element={<Navigate to="/registro" replace />} />
       <Route path="/register" element={<Navigate to="/registro" replace />} />
       <Route path="/vendedor/registro" element={<Navigate to="/registro" replace />} />
